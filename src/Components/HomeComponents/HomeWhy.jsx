@@ -99,14 +99,16 @@ export default function HomeWhy() {
       >
         <div className="grid grid-cols-1 lg:grid-cols-2 h-full">
           {/* Left Side - Sticky */}
+          {/* Left Side - Sticky */}
           <motion.div
             variants={leftVariants}
-            className="flex items-center justify-center p-8 lg:sticky lg:top-0 lg:h-screen"
+            className="flex items-center justify-center pt-8 lg:sticky lg:top-0 lg:h-screen"
           >
-            <div className="max-w-2xl space-y-6">
+            <div className="max-w-2xl space-y-6 flex flex-col justify-center h-full">
               <h2 className="font-extrabold text-4xl lg:text-7xl leading-tight text-gray-900">
                 Why choose <span className="text-blue-600">our</span>{" "}
-                educational <span className="text-yellow-500">consultancy</span>?
+                educational <span className="text-yellow-500">consultancy</span>
+                ?
               </h2>
 
               <p className="text-lg text-gray-700">
@@ -144,7 +146,11 @@ export default function HomeWhy() {
                     initial={{ opacity: 0, x: index % 2 === 0 ? -50 : 50 }}
                     animate={
                       itemInView
-                        ? { opacity: 1, x: 0, transition: { duration: 0.8, ease: "easeOut" } }
+                        ? {
+                            opacity: 1,
+                            x: 0,
+                            transition: { duration: 0.8, ease: "easeOut" },
+                          }
                         : { opacity: 0.3, x: index % 2 === 0 ? -30 : 30 }
                     }
                     className={`relative p-6 flex min-h-[25vh] items-center ${
@@ -156,7 +162,11 @@ export default function HomeWhy() {
                       className="absolute top-1/2 transform -translate-y-1/2 text-[8rem] lg:text-[12rem] text-gray-100 font-bold select-none pointer-events-none"
                       animate={
                         itemInView
-                          ? { scale: 1, rotate: 0, transition: { duration: 1, ease: "easeOut" } }
+                          ? {
+                              scale: 1,
+                              rotate: 0,
+                              transition: { duration: 1, ease: "easeOut" },
+                            }
                           : { scale: 0.8, rotate: index % 2 === 0 ? -10 : 10 }
                       }
                       style={{
@@ -172,17 +182,27 @@ export default function HomeWhy() {
                       className="relative z-10 max-w-md"
                       animate={
                         itemInView
-                          ? { y: 0, scale: 1, transition: { duration: 0.6, delay: 0.2 } }
+                          ? {
+                              y: 0,
+                              scale: 1,
+                              transition: { duration: 0.6, delay: 0.2 },
+                            }
                           : { y: 20, scale: 0.95 }
                       }
                     >
-                      <motion.div className="text-4xl mb-4">{feature.icon}</motion.div>
+                      <motion.div className="text-4xl mb-4">
+                        {feature.icon}
+                      </motion.div>
 
                       <motion.h3
                         className="text-2xl lg:text-3xl font-semibold text-gray-800 mb-4"
                         animate={
                           itemInView
-                            ? { opacity: 1, y: 0, transition: { duration: 0.5, delay: 0.3 } }
+                            ? {
+                                opacity: 1,
+                                y: 0,
+                                transition: { duration: 0.5, delay: 0.3 },
+                              }
                             : { opacity: 0.7, y: 10 }
                         }
                       >
@@ -193,7 +213,11 @@ export default function HomeWhy() {
                         className="text-gray-700 mb-4 text-lg leading-relaxed"
                         animate={
                           itemInView
-                            ? { opacity: 1, y: 0, transition: { duration: 0.5, delay: 0.4 } }
+                            ? {
+                                opacity: 1,
+                                y: 0,
+                                transition: { duration: 0.5, delay: 0.4 },
+                              }
                             : { opacity: 0.5, y: 15 }
                         }
                       >
@@ -206,7 +230,11 @@ export default function HomeWhy() {
                         className="rounded-lg shadow-md mb-4"
                         animate={
                           itemInView
-                            ? { opacity: 1, y: 0, transition: { duration: 0.5, delay: 0.5 } }
+                            ? {
+                                opacity: 1,
+                                y: 0,
+                                transition: { duration: 0.5, delay: 0.5 },
+                              }
                             : { opacity: 0.5, y: 15 }
                         }
                       />
@@ -215,7 +243,10 @@ export default function HomeWhy() {
                         className="w-16 h-1 bg-gradient-to-r from-yellow-500 to-orange-500 rounded-full"
                         animate={
                           itemInView
-                            ? { scaleX: 1, transition: { duration: 0.8, delay: 0.5 } }
+                            ? {
+                                scaleX: 1,
+                                transition: { duration: 0.8, delay: 0.5 },
+                              }
                             : { scaleX: 0 }
                         }
                         style={{ transformOrigin: "left" }}
@@ -228,7 +259,11 @@ export default function HomeWhy() {
                         className="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-px h-16 bg-gradient-to-b from-gray-300 to-transparent"
                         animate={
                           itemInView
-                            ? { opacity: 1, scaleY: 1, transition: { duration: 0.8, delay: 0.6 } }
+                            ? {
+                                opacity: 1,
+                                scaleY: 1,
+                                transition: { duration: 0.8, delay: 0.6 },
+                              }
                             : { opacity: 0.3, scaleY: 0.5 }
                         }
                         style={{ transformOrigin: "top" }}

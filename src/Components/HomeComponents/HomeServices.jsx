@@ -1,155 +1,180 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { useInView } from "framer-motion";
-import { useRef } from "react";
+import {
+  FaUserTie,
+  FaLanguage,
+  FaUniversity,
+  FaChalkboardTeacher,
+  FaBriefcase,
+  FaGlobeAsia,
+  FaPassport,
+  FaChartLine,
+} from "react-icons/fa";
 import { Link } from "react-router-dom";
 
 const services = [
   {
-    id: 1,
-    number: "01",
+    icon: <FaUserTie color="#fff" />,
     title: "One-on-One Career Counseling",
     description:
       "Personalized guidance to help students choose the right academic or professional path based on their interests and goals.",
-    icon: "💬",
-    color: "bg-yellow-400",
+    points: [
+      "Personal Assessment",
+      "Career Planning",
+      "Goal Setting",
+      "95% Pass Rate",
+    ],
+    bgColor: "#2E86C1",
   },
   {
-    id: 2,
-    number: "02",
-    title: "Japanese Language Training (JLPT/NAT)",
+    icon: <FaLanguage color="#fff" />,
+    title: "Japanese Language Training",
     description:
       "Certified training programs from N5 to N1 level, focused on clearing JLPT, NAT, and language exams required for Japanese institutions.",
-    icon: "📄",
-    color: "bg-yellow-300",
+    points: [
+      "JLPT Preparation",
+      "NAT Training",
+      "Speaking Practice",
+      "200+ Admissions",
+    ],
+    bgColor: "#E67E22",
   },
   {
-    id: 3,
-    number: "03",
-    title: "University & College Admissions Support",
+    icon: <FaUniversity color="#fff" />,
+    title: "Documentation Preparation",
     description:
       "Complete support with documentation, application forms, essays, and communication with Japanese schools and universities.",
-    icon: "🎓",
-    color: "bg-yellow-500",
-  },
-  {
-    id: 4,
-    number: "04",
-    title: "Specified Skilled Worker (SSW) Program Prep",
-    description:
-      "Special coaching for SSW candidates including language, skills, and interview preparation tailored to Japan's labor market.",
-    icon: "💻",
-    color: "bg-yellow-600",
+    points: [
+      "Application Prep",
+      "Essay Writing",
+      "School Communication",
+      "85% Success Rate",
+    ],
+    bgColor: "#9B59B6",
   },
 ];
 
-const containerVariants = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: {
-      staggerChildren: 0.2,
-      delayChildren: 0.1,
-    },
-  },
-};
-
+// Slide-up animation for the card
 const cardVariants = {
   hidden: { opacity: 0, y: 50 },
-  visible: {
+  visible: (i) => ({
     opacity: 1,
     y: 0,
-    transition: { duration: 0.6, ease: "easeOut" },
-  },
+    transition: { delay: i * 0.15, type: "spring", stiffness: 70 },
+  }),
 };
 
-const ServiceCard = ({ service }) => {
-  return (
-    <motion.div
-      variants={cardVariants}
-      className="bg-white/30 backdrop-blur-md rounded-2xl p-8 shadow-lg hover:shadow-xl border border-white/20 group cursor-pointer relative overflow-hidden text-gray-900"
-      whileHover={{
-        scale: 1.02,
-        y: -8,
-        transition: { duration: 0.3, ease: "easeOut" },
-      }}
-    >
-      {/* Number badge */}
-      <div
-        className={`absolute top-6 right-6 w-10 h-10 ${service.color} rounded-full flex items-center justify-center text-gray-900 font-bold text-sm`}
-      >
-        {service.number}
-      </div>
-
-      {/* Icon */}
-      <div
-        className={`w-16 h-16 rounded-2xl flex items-center justify-center text-gray-900 text-2xl mb-6`}
-      >
-        {service.icon}
-      </div>
-
-      <h3 className="text-xl font-bold text-gray-900 mb-4 leading-tight">
-        {service.title}
-      </h3>
-      <p className="text-gray-700 text-sm leading-relaxed">
-        {service.description}
-      </p>
-    </motion.div>
-  );
+// Slide-up animation for the points
+const pointVariants = {
+  hidden: { opacity: 0, y: 10 },
+  visible: (i) => ({
+    opacity: 1,
+    y: 0,
+    transition: { delay: i * 0.1, type: "tween" },
+  }),
 };
 
-export default function HomeServices() {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, threshold: 0.2 });
-
+export default function ServicesSection() {
   return (
-    <section
-      className="py-20 bg-gradient-to-t from-[#ece6df] to-white"
-      ref={ref}
-    >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
-          transition={{ duration: 0.8, ease: "easeOut" }}
-          className="text-center mb-16 text-gray-900"
-        >
-          <h2 className="text-5xl font-bold mb-6">Our Core Services</h2>
-          <div className="w-16 h-1 bg-yellow-300 mx-auto mb-8"></div>
-          <p className="text-gray-700 text-lg max-w-3xl mx-auto leading-relaxed">
-            Discover our comprehensive suite of educational services designed to
-            empower your learning journey and unlock your full potential.
-          </p>
-        </motion.div>
+    <section className="py-20 bg-gray-50">
+      <div className="container mx-auto px-6">
+        {/* Section Title */}
+        <div className="flex items-center justify-center flex-col">
+          <motion.h2
+            className="text-4xl md:text-6xl font-extrabold text-gray-900 text-center mb-6"
+            initial={{ opacity: 0, y: -50 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
+          >
+            Discover Our Services
+          </motion.h2>
+          <motion.p
+            className="text-xl md:text-2xl max-w-4xl font-extralight text-gray-900 text-center mb-16"
+            initial={{ opacity: 0, y: -50 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1, ease: "easeOut" }}
+          >
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus quae
+            obcaecati accusantium unde eius aliquid natus possimus sequi officia
+            omnis?
+          </motion.p>
+        </div>
 
-        <motion.div
-          variants={containerVariants}
-          initial="hidden"
-          animate={isInView ? "visible" : "hidden"}
-          className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-8 mb-16"
-        >
-          {services.map((service) => (
-            <ServiceCard key={service.id} service={service} />
+        {/* Services Grid */}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+          {services.map((service, idx) => (
+            <motion.div
+              key={idx}
+              custom={idx}
+              variants={cardVariants}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.2 }}
+              className="rounded-2xl shadow-xl p-8 hover:shadow-2xl transition-all duration-300 flex flex-col justify-between"
+              style={{ backgroundColor: service.bgColor }}
+            >
+              {/* Icon */}
+              <motion.div
+                className="text-5xl mb-5"
+                initial={{ opacity: 0, scale: 0.8 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                transition={{ duration: 0.5 }}
+                viewport={{ once: true }}
+              >
+                {service.icon}
+              </motion.div>
+
+              {/* Title */}
+              <motion.h3
+                className="text-2xl font-bold mb-3 text-white"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.2 }}
+                viewport={{ once: true }}
+              >
+                {service.title}
+              </motion.h3>
+
+              {/* Description */}
+              <motion.p
+                className="text-white mb-5 leading-relaxed"
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.5, delay: 0.3 }}
+                viewport={{ once: true }}
+              >
+                {service.description}
+              </motion.p>
+
+              {/* Points */}
+              <ul className="list-disc list-inside text-white space-y-1">
+                {service.points.map((point, i) => (
+                  <motion.li
+                    key={i}
+                    custom={i}
+                    variants={pointVariants}
+                    initial="hidden"
+                    whileInView="visible"
+                    viewport={{ once: true }}
+                  >
+                    {point}
+                  </motion.li>
+                ))}
+              </ul>
+            </motion.div>
           ))}
-        </motion.div>
-
+        </div>
         <motion.div
+          className="flex justify-center mt-12"
           initial={{ opacity: 0, y: 20 }}
-          animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
-          transition={{ duration: 0.8, delay: 0.8, ease: "easeOut" }}
-          className="text-center flex flex-col sm:flex-row gap-4 justify-center items-center"
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1, delay: 0.3 }}
+          viewport={{ once: true }}
         >
           <Link to="/services">
-            <motion.button
-              className="border border-yellow-300 px-8 py-4 rounded-full font-semibold text-lg shadow-lg transition-all duration-300 text-gray-900"
-              whileHover={{
-                scale: 1.05,
-                boxShadow: "0 10px 30px rgba(255, 235, 216, 0.3)",
-              }}
-              whileTap={{ scale: 0.98 }}
-            >
-              Explore Other Services
-            </motion.button>
+            <button className="px-6 py-2 bg-[#002452] text-white rounded-2xl shadow-xl text-2xl font-bold transitiion duration-300 ease-in-out transition-all hover:-translate-y-1 hover:scale-105">
+              Explore More
+            </button>
           </Link>
         </motion.div>
       </div>

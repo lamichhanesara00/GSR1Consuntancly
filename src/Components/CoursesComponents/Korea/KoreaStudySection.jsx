@@ -80,14 +80,11 @@ export default function KoreaStudySection() {
           </div>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4">
+          {/* <div className="flex flex-col sm:flex-row gap-4">
             <button className="bg-[#002452] hover:bg-blue-900 text-white px-8 py-4 rounded-lg font-semibold transition-all duration-200 hover:scale-105 shadow-md">
               Apply for Next Intake
             </button>
-            <button className="border-2 border-[#002452] text-[#002452] hover:bg-[#002452] hover:text-white px-8 py-4 rounded-lg font-semibold transition-all duration-200">
-              Download Brochure
-            </button>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

@@ -68,9 +68,9 @@ export default function StudyAbroad() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#FFF8F0]">
+    <div className="min-h-screen bg-gray-100">
       {/* Main Title Section */}
-      <section className="py-16 px-6">
+      <section className="py-12">
         <div
           ref={titleRef}
           className={`container mx-auto max-w-4xl text-center transition-all duration-1000 ${
@@ -79,10 +79,10 @@ export default function StudyAbroad() {
               : "opacity-0 translate-y-8"
           }`}
         >
-          <h1 className="text-5xl font-bold text-[#002452] mb-4">
+          <h1 className="text-4xl md:text-6xl font-extrabold text-gray-900 text-center mb-6">
             Study Abroad Programs
           </h1>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto">
+          <p className="text-xl text-gray-600 max-w-4xl mx-auto">
             Unlock your potential with world-class education in Japan and Korea.
             Experience new cultures while advancing your academic and
             professional goals.
@@ -91,7 +91,7 @@ export default function StudyAbroad() {
       </section>
 
       {/* Section 1: Study in Japan - Image first on mobile */}
-      <section className="py-16 px-6">
+      <section className="py-12 px-6">
         <div className="container mx-auto max-w-7xl">
           <div
             ref={japanRef}
@@ -241,11 +241,6 @@ export default function StudyAbroad() {
             }`}
           >
             <div className="mb-8">
-              <img
-                src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
-                alt="Students studying abroad"
-                className="w-24 h-24 rounded-full mx-auto object-cover shadow-md mb-6"
-              />
               <h2 className="text-4xl font-bold text-[#002452] mb-4">
                 Ready to Start Your Journey?
               </h2>

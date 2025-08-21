@@ -12,7 +12,7 @@ export default function ServicesMain() {
       <CoreServices />
       {/* <ServicesDetails /> */}
       <StudentProcess />
-      <FaqSection />
+      {/* <FaqSection /> */}
     </div>
   );
 }

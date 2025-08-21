@@ -1,77 +1,118 @@
 import React from "react";
+import {
+  UserCheck,
+  Languages,
+  FileText,
+  CreditCard,
+  Users,
+  Plane,
+} from "lucide-react";
+import { Link } from "react-router-dom";
 
 export default function JourneySection() {
-  const steps = [
+  const offerings = [
     {
       id: 1,
-      title: "Select Your Program & University",
-      description: "Choose a program and university that matches your goals.",
+      icon: UserCheck,
+      title: "Counseling Based on Student Capabilities",
+      description:
+        "Personalized guidance tailored to your strengths and career goals.",
     },
     {
       id: 2,
-      title: "Prepare & Submit Application",
-      description: "Prepare your application and submit required documents.",
+      icon: Languages,
+      title: "Basic-to-Advanced Japanese Language",
+      description:
+        "Comprehensive language training from beginner (N5) to advanced (N1) levels.",
     },
     {
       id: 3,
-      title: "Apply for Student Visa",
+      icon: FileText,
+      title: "Preparation for Tests",
       description:
-        "Apply for a student visa and get ready for an unforgettable experience.",
+        "Expert coaching for JFT A2 and other required examinations.",
+    },
+    {
+      id: 4,
+      icon: CreditCard,
+      title: "Documentation & Visa Preparation",
+      description:
+        "Complete assistance with paperwork and visa application process.",
+    },
+    {
+      id: 5,
+      icon: Users,
+      title: "SSW Training Programs",
+      description:
+        "Specialized skill training for Specified Skilled Worker program.",
+    },
+    {
+      id: 6,
+      icon: Plane,
+      title: "Pre-departure & Cultural Training",
+      description:
+        "Essential preparation for living and working in Japanese culture.",
     },
   ];
 
   return (
-    <section className="relative py-20 px-6 m-6 md:m-12 rounded-2xl overflow-hidden">
+    <section className="relative py-16 px-6 m-6 md:m-12 rounded-2xl overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 rounded-2xl overflow-hidden">
         <img
           src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80"
-          alt="Seoul cityscape"
+          alt="Japan cityscape"
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-[#002452]/60 rounded-2xl"></div>
+        <div className="absolute inset-0 bg-[#002452]/70 rounded-2xl"></div>
       </div>
 
       {/* Content */}
-      <div className="relative z-10 max-w-6xl mx-auto text-center space-y-8">
+      <div className="relative z-10 max-w-7xl mx-auto text-center space-y-8">
         <div className="space-y-4">
-          <h2 className="text-3xl md:text-4xl font-bold text-white">
-            Your Journey to Japan
+          <h2 className="text-3xl md:text-5xl font-bold text-white">
+            What We Offer to <span className="text-yellow-400">Students</span>
           </h2>
-          <p className="text-lg md:text-xl max-w-3xl mx-auto text-white/90">
-            Embark on an exciting journey to study in Japan! From choosing the
-            right course to settling in your new city, we support every step of
-            your journey.
+          <p className="text-lg md:text-xl max-w-4xl mx-auto text-white/90 leading-relaxed">
+            From personalized counseling to comprehensive training programs, we
+            provide complete support to help you succeed in your Japanese
+            journey under the SSW program.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-6 mt-12">
-          {steps.map((step, index) => (
-            <div
-              key={step.id}
-              className="bg-[#002452] py-5 px-2 rounded-xl shadow-lg border border-white/10 hover:shadow-xl transition-all duration-300 hover:scale-105"
-            >
-              <div className="flex flex-col items-center text-center space-y-4">
-                <div className="w-12 h-12 bg-yellow-400 rounded-full flex items-center justify-center text-[#002452] font-bold text-lg">
-                  {step.id}
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mt-16">
+          {offerings.map((offering, index) => {
+            const IconComponent = offering.icon;
+            return (
+              <div
+                key={offering.id}
+                className="bg-[#002452]/50 backdrop-blur-sm py-8 px-6 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 hover:bg-[#002452]/60 group"
+                style={{ animationDelay: `${index * 100}ms` }}
+              >
+                <div className="flex flex-col items-center text-center space-y-4">
+                  <div className="w-16 h-16 bg-yellow-400 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                    <IconComponent className="w-8 h-8 text-[#002452]" />
+                  </div>
+                  <h3 className="font-bold text-xl text-white group-hover:text-yellow-400 transition-colors duration-300">
+                    {offering.title}
+                  </h3>
+                  <p className="text-white/80 leading-relaxed text-sm">
+                    {offering.description}
+                  </p>
                 </div>
-                <h3 className="font-semibold text-xl text-white">
-                  {step.title}
-                </h3>
-                <p className="text-white/80 leading-relaxed">
-                  {step.description}
-                </p>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
 
-        {/* Optional CTA Button */}
-        <div className="mt-12">
-          <button className="bg-yellow-400 text-[#002452] font-extrabold px-8 py-2 rounded-lg hover:bg-yellow-500 transition-colors shadow-lg hover:scale-105 transform">
-            Start Your Journey
-          </button>
-        </div>
+        {/* CTA Button */}
+        <Link to="/contact">
+          <div className="mt-12">
+            <button className="bg-yellow-400 text-[#002452] font-bold px-10 py-4 rounded-full hover:bg-yellow-500 transition-all duration-300 shadow-lg hover:scale-105 transform text-lg">
+              Start Your Journey Today
+            </button>
+          </div>
+        </Link>
       </div>
     </section>
   );

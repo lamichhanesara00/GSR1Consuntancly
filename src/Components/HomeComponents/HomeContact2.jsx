@@ -14,7 +14,7 @@ const features = [
   },
   {
     number: "02",
-    title: "Expert Knowledge",
+    title: "Learn From Experts",
     description:
       "Benefit from years of experience and insider knowledge about universities, courses, and admission processes worldwide.",
     icon: "👩‍🏫",
@@ -22,22 +22,14 @@ const features = [
   },
   {
     number: "03",
-    title: "Application Support",
+    title: "Documentation & Application Support",
     description:
-      "Get end-to-end assistance in preparing, refining, and submitting your applications for the best chances of success.",
+      "Get end-to-end assistance in preparing, refining, and submitting your documents and applications for the best chances of success.",
     icon: "📝",
     img: "final/visa.jpg",
   },
   {
     number: "04",
-    title: "Scholarship Assistance",
-    description:
-      "We help identify and apply for scholarships, grants, and funding opportunities to make education more affordable.",
-    icon: "💰",
-    img: "final/scholar.jpg",
-  },
-  {
-    number: "05",
     title: "Smooth Visa Process",
     description:
       "Our visa guidance ensures you have the correct documentation and meet all requirements without unnecessary stress.",
@@ -45,12 +37,12 @@ const features = [
     img: "final/sVisa.jpg",
   },
   {
-    number: "06",
-    title: "Ongoing Support",
+    number: "05",
+    title: "Final Preparation & Departure",
     description:
-      "From pre-departure briefings to settling in abroad, we're with you every step of your educational journey.",
-    icon: "🤝",
-    img: "final/support.jpg",
+      "We guide you through your final preparations, from packing tips and cultural orientation to travel arrangements, ensuring a smooth and confident departure.",
+    icon: "💰",
+    img: "final/scholar.jpg",
   },
 ];
 
@@ -102,13 +94,13 @@ export default function HomeContact2() {
           >
             <motion.div
               variants={leftVariants}
-              className="flex items-center justify-center sm:p-6 lg:pt-16 lg:sticky lg:top-0"
+              className="flex items-center justify-center sm:p-6 lg:pt-22 lg:sticky lg:top-0"
             >
               <div className="max-w-2xl text-left space-y-4 sm:space-y-6">
                 <h2 className="font-extrabold text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-7xl leading-tight text-gray-900">
-                  Why choose <span className="text-blue-600">our</span>{" "}
+                  Why choose <span className="text-[#002452]">our</span>{" "}
                   educational{" "}
-                  <span className="text-yellow-500">consultancy</span>?
+                  <span className="text-[#EFB000]">consultancy</span>?
                 </h2>
 
                 <p className="text-base sm:text-lg text-gray-700">
@@ -118,7 +110,7 @@ export default function HomeContact2() {
                 </p>
 
                 <Link to="/contact">
-                  <button className="px-4 sm:px-6 py-2 sm:py-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold rounded-xl shadow-lg transition text-sm sm:text-base">
+                  <button className="px-4 sm:px-6 py-2 sm:py-3 bg-[#002452] hover:bg-blue-900 text-white font-semibold rounded-xl shadow-lg transition text-sm sm:text-base">
                     Book a Free Consultation
                   </button>
                 </Link>
@@ -158,7 +150,7 @@ export default function HomeContact2() {
                 >
                   {/* Large background number */}
                   <motion.span
-                    className="absolute top-1/2 transform -translate-y-1/2 text-6xl sm:text-8xl lg:text-[10rem] xl:text-[12rem] text-gray-100 font-bold select-none pointer-events-none"
+                    className="absolute top-30 transform -translate-y-1/2 text-6xl sm:text-8xl lg:text-[10rem] xl:text-[12rem] text-gray-100 font-bold select-none pointer-events-none"
                     animate={
                       isFirstOrLast || itemInView
                         ? {

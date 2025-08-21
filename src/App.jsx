@@ -12,11 +12,14 @@ import StudyinJapan from "./Pages/StudyinJapan";
 import FAQ from "./Pages/FAQ";
 import StudyKorea from "./Pages/StudyinKorea";
 import WhatsAppButton from "./Components/HelperComponents/WhatsAppButton";
+import English from "./Pages/english";
+import Documentation from "./Pages/Documentation";
+import Form from "./Pages/Form";
 
 function App() {
   return (
     <>
-    <WhatsAppButton/>
+      <WhatsAppButton />
       <ScrollToTop />
       <Navbar />
       <Routes>
@@ -27,8 +30,11 @@ function App() {
         <Route element={<ContactPage />} path="/contact" />
         <Route element={<Gallery />} path="/gallery" />
         <Route element={<StudyinJapan />} path="/courses/study-in-japan" />
+        <Route element={<English />} path="/courses/english" />
         <Route element={<FAQ />} path="/faq" />
         <Route element={<StudyKorea />} path="/courses/study-in-korea" />
+        <Route element={<Documentation />} path="/documentation" />
+        <Route element={<Form />} path="/admission-form" />
       </Routes>
       <Footer />
     </>

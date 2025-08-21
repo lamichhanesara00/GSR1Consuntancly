@@ -1,6 +1,13 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Facebook, Mail, Phone, ChevronDown } from "lucide-react";
+import {
+  Facebook,
+  Mail,
+  Phone,
+  ChevronDown,
+  ChevronRight,
+  ArrowRight,
+} from "lucide-react";
 import { BsTiktok, BsWhatsapp } from "react-icons/bs";
 
 // Mock components for demo - replace with actual react-router-dom imports
@@ -104,23 +111,28 @@ export default function Navbar() {
 
   // Navigation links (without contact us)
   const navLinks = [
-    { to: "/", label: "Home" },
     { to: "/about", label: "About Us" },
     { to: "/services", label: "Our Services" },
     { to: "/gallery", label: "Gallery" },
-    { to: "/faq", label: "FAQ's" },
+    { to: "/documentation", label: "Documentation" },
+    { to: "/admission-form", label: "Form" },
   ];
 
   const courseLinks = [
+    {
+      to: "/courses/study-in-japan",
+      label: "Study in Japan",
+      description: "Your pathway to Japanese education",
+    },
     {
       to: "/courses/study-in-korea",
       label: "Study in Korea",
       description: "Complete guidance for Korean universities",
     },
     {
-      to: "/courses/study-in-japan",
-      label: "Study in Japan",
-      description: "Your pathway to Japanese education",
+      to: "/courses/english",
+      label: "Study English",
+      description: "Complete guidance for fluent english",
     },
   ];
 
@@ -564,7 +576,7 @@ export default function Navbar() {
         <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between text-xs sm:text-sm gap-2 sm:gap-3 md:gap-0">
           {/* Copyright */}
           <span className="text-center sm:text-left order-2 sm:order-1">
-            © {new Date().getFullYear()} GS Redu Academy. All rights reserved.
+            © {new Date().getFullYear()} GSR edu Academy. All rights reserved.
           </span>
 
           {/* Middle Links */}
