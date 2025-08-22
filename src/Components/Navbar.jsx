@@ -114,6 +114,7 @@ export default function Navbar() {
     { to: "/about", label: "About Us" },
     { to: "/services", label: "Our Services" },
     { to: "/gallery", label: "Gallery" },
+        { to: "/faq", label: "FAQ's" },
     { to: "/documentation", label: "Documentation" },
     { to: "/admission-form", label: "Form" },
   ];
@@ -164,13 +165,13 @@ export default function Navbar() {
           </div>
 
           {/* Call-to-action */}
-          <a
-            href="/book"
+          <Link
+            to="/contact"
             className="bg-yellow-400 text-[#002452] font-semibold px-2 sm:px-4 py-1 rounded-md hover:bg-yellow-500 transition text-xs sm:text-sm"
           >
             <span className="hidden sm:inline">Book a Consultation</span>
             <span className="sm:hidden">Book</span>
-          </a>
+          </Link>
         </div>
       </motion.div>
 
@@ -590,7 +591,7 @@ export default function Navbar() {
             >
               Contact
             </a>
-            <a href="/book" className="hover:text-yellow-400 transition-colors">
+            <a href="/contact" className="hover:text-yellow-400 transition-colors">
               Book Now
             </a>
           </div>

@@ -56,7 +56,7 @@ export default function StudyEnglish() {
           <div className="relative group">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl">
               <img
-                src="/studyenglish.jpg"
+                src="/WhatsApp Image 2025-08-17 at 08.02.35_456f52ee.jpg"
                 alt="Study English Abroad"
                 className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
               />

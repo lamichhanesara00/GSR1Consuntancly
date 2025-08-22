@@ -21,9 +21,9 @@ const HomeIntro = () => {
   };
 
   return (
-    <section className="relative overflow-hidden bg-white">
+    <section className="relative overflow-hidden bg-white py-20">
       <motion.div
-        className="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10"
+        className="max-w-7xl mx-auto px-6 lg:px-12 grid grid-cols-1 md:grid-cols-2 gap-16 items-center relative z-10"
         variants={container}
         initial="hidden"
         whileInView="visible"
@@ -37,7 +37,7 @@ const HomeIntro = () => {
           transition={{ duration: 0.5 }}
         >
           <img
-            src="Aboutvision.jpg"
+            src="GSR.jpg"
             alt="GSR Abroad Consultancy"
             className="w-full h-auto rounded-3xl shadow-2xl object-cover transform transition-transform duration-500"
           />
@@ -47,30 +47,30 @@ const HomeIntro = () => {
 
         {/* Text Section */}
         <motion.div className="space-y-6" variants={fadeUp}>
-          <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
-            Choose GSR Educational Consultancy — Your Trusted Abroad Partner
+          <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 leading-snug">
+            Choose <span className="text-yellow-500">GSR Educational Consultancy</span> — 
+            Your Trusted Abroad Partner
           </h2>
-          <p className="text-lg text-gray-700 leading-relaxed">
+          <p className="text-lg text-gray-700 leading-relaxed max-w-xl">
             At GSR, we guide students toward achieving their dreams of studying
             abroad with confidence. From selecting the right university to visa
             assistance and pre-departure preparation, our team ensures a smooth
-            journey every step of the way. Your future deserves the best — and
-            that’s what we deliver.
+            journey every step of the way. <br />
+            <span className="font-semibold text-gray-900">Your future deserves the best — and that’s what we deliver.</span>
           </p>
-          {/* Optional Button */}
-          {/* <motion.button
-            className="px-8 py-3 bg-gradient-to-r from-yellow-400 to-yellow-500 text-white rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all"
+          <motion.button
+            className="px-8 py-3 bg-gradient-to-r from-yellow-400 to-yellow-500 text-white font-semibold rounded-full shadow-lg hover:shadow-xl transform hover:scale-105 transition-all"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
             Start Your Journey
-          </motion.button> */}
+          </motion.button>
         </motion.div>
       </motion.div>
 
       {/* Decorative gradient blobs */}
-      {/* <div className="absolute top-0 right-0 w-72 h-72 bg-yellow-200 rounded-full blur-3xl opacity-40"></div>
-      <div className="absolute bottom-0 left-0 w-72 h-72 bg-yellow-300 rounded-full blur-3xl opacity-30"></div> */}
+      <div className="absolute top-0 right-0 w-72 h-72 bg-yellow-200 rounded-full blur-3xl opacity-40"></div>
+      <div className="absolute bottom-0 left-0 w-72 h-72 bg-yellow-300 rounded-full blur-3xl opacity-30"></div>
     </section>
   );
 };

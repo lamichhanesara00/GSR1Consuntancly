@@ -87,8 +87,18 @@ export default function GalleryPage() {
     { src: "/WhatsApp Image 2025-08-17 at 08.03.57_d383c851.jpg", type: "image"},
     { src: "/WhatsApp Video 2025-08-18 at 00.19.53_d4f70c51.mp4", type: "video"},
     { src: "/WhatsApp Video 2025-08-18 at 00.19.53_32558a84.mp4", type: "video"},
-    { src: "/WhatsApp Video 2025-08-18 at 00.19.53_e01cc2b9.mp4", type: "video"},
-    
+    {src: "/images/IMG-20250817-WA0002.jpg", type: "image"},
+    {src: "/images/IMG-20250817-WA0003.jpg", type: "image"},
+    {src: "/images/IMG-20250817-WA0005.jpg", type: "image"},
+    {src: "/images/IMG-20250817-WA0006.jpg", type: "image"},
+    {src: "/images/IMG-20250822-WA0001.jpg", type: "image"},
+    {src: "/images/IMG-20250822-WA0002.jpg", type: "image"},
+    {src: "/images/IMG-20250822-WA0003.jpg", type: "image"},
+    {src: "/images/IMG-20250822-WA0004.jpg", type: "image"},
+    {src: "/images/IMG-20250822-WA0005.jpg", type: "image"},
+    {src: "/images/IMG-20250822-WA0006.jpg", type: "image"},
+    {src: "/images/IMG-20250822-WA0007.jpg", type: "image"},
+    {src: "/images/IMG-20250822-WA0008.jpg", type: "image"},
   ];
 
   const openModal = (index) => {
@@ -168,6 +178,7 @@ export default function GalleryPage() {
                 "Browse through our featured collection of rooms and spaces."
               )}
             </p>
+      
           </div>
           {isLoading ? (
             <GallerySkeletonGrid count={12} />
@@ -187,6 +198,7 @@ export default function GalleryPage() {
                         : "1/1",
                   }}
                 >
+       
                   <LazyMotionItem type={file.type} src={file.src} />
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-all duration-500 flex items-center justify-center opacity-0 group-hover:opacity-100">
                     <div className="bg-white/95 backdrop-blur-md rounded-full px-6 py-3 transform translate-y-6 group-hover:translate-y-0 transition-all duration-500 shadow-lg">

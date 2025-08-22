@@ -9,7 +9,7 @@ export default function AboutVision() {
       description:
         "Our courses are taught by industry-leading experts to give you the best learning experience.",
       icon: "👨‍🏫",
-      img: "https://images.unsplash.com/photo-1513258496099-48168024aec0?w=900&auto=format&fit=crop&q=60",
+      img: "/images/IMG-20250822-WA0001.jpg",
     },
     {
       number: "02",
@@ -17,7 +17,7 @@ export default function AboutVision() {
       description:
         "Learn from professionals who guide you step-by-step and simplify complex topics.",
       icon: "📘",
-      img: "https://images.unsplash.com/photo-1522202195461-377ffcf1c62f?w=900&auto=format&fit=crop&q=60",
+      img: "/images/IMG-20250822-WA0001.jpg",
     },
     {
       number: "03",
@@ -25,7 +25,7 @@ export default function AboutVision() {
       description:
         "Get step-by-step guidance to complete your applications and visa requirements efficiently and stress-free.",
       icon: "✈️",
-      img: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=900&auto=format&fit=crop&q=60",
+      img: "/images/WhatsApp Image 2025-08-17 at 08.03.57_d383c851.jpg",
     },
     {
       number: "04",
@@ -79,7 +79,7 @@ export default function AboutVision() {
             viewport={{ once: true, amount: 0.3 }}
           >
             <img
-              src="/Aboutvision.jpg"
+              src="/images/IMG-20250822-WA0001.jpg"
               alt="Background 1"
               className="w-full h-full object-cover"
             />
@@ -94,7 +94,7 @@ export default function AboutVision() {
             viewport={{ once: true, amount: 0.3 }}
           >
             <img
-              src="/Aboutvision.jpg"
+              src="/images/IMG-20250822-WA0006.jpg"
               alt="Background 2"
               className="w-full h-full object-cover"
             />
@@ -102,7 +102,7 @@ export default function AboutVision() {
 
           {/* Main Image */}
           <motion.img
-            src="/Aboutvision.jpg"
+            src="/images/IMG-20250817-WA0005.jpg"
             alt="Student Learning"
             className="relative z-10 w-120 h-72 md:w-80 md:h-80 object-cover md:rounded-full shadow-2xl md:border-8 md:border-gray-100"
             initial={{ opacity: 0, scale: 0.8 }}

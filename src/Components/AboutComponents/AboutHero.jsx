@@ -78,7 +78,7 @@ export default function AboutHero() {
       {/* Background image */}
       <div
         className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: "url('/Aboutvision.jpg')" }}
+        style={{ backgroundImage: "url('/about1.jpg')" }}
       />
 
       {/* Overlay */}

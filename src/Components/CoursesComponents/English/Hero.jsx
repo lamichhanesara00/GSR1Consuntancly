@@ -14,7 +14,7 @@ export default function Hero() {
 
     const whatsappMessage = `Hello Omni Global,%0A%0AI am interested in studying English. Here are my details:%0A%0AName: ${name}%0AEmail: ${email}%0APhone: ${phone}%0APreferred Course: ${preferredCourse}%0AMessage: ${message}%0A%0APlease get in touch with me.`;
 
-    const whatsappURL = `https://wa.me/9779860444420?text=${whatsappMessage}`;
+    const whatsappURL = `https://wa.me/9779849011240?text=${whatsappMessage}`;
     window.open(whatsappURL, "_blank");
     form.current.reset();
   };

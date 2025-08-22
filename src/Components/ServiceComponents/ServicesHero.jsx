@@ -8,7 +8,7 @@ export default function ServicesHero() {
       {/* Background image */}
       <div
         className="absolute inset-0 bg-cover bg-center"
-        style={{ backgroundImage: "url('Aboutvision.jpg')" }}
+        style={{ backgroundImage: "url('WhatsApp Image 2025-08-22 at 09.26.36_e5795502.jpg')" }}
       />
 
       {/* Overlay */}
