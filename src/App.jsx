@@ -12,7 +12,7 @@ import StudyinJapan from "./Pages/StudyinJapan";
 import FAQ from "./Pages/FAQ";
 import StudyKorea from "./Pages/StudyinKorea";
 import WhatsAppButton from "./Components/HelperComponents/WhatsAppButton";
-import English from "./Pages/english";
+import English from "./Pages/English";
 import Documentation from "./Pages/Documentation";
 import Form from "./Pages/Form";
 

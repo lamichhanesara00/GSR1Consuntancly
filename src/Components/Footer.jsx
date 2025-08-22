@@ -4,7 +4,7 @@ import { Facebook } from "lucide-react";
 import { BsWhatsapp, BsTiktok } from "react-icons/bs";
 
 export default function Footer() {
-  const phoneNumber = "+977 980-3016479";
+  const phoneNumber = "+977 9849011240";
   const email = "gsreduacademy@gmail.com";
   const location = "Gongabu, Kathmandu, Nepal";
 

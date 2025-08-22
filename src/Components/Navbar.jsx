@@ -159,7 +159,7 @@ export default function Navbar() {
             </div>
             <div className="flex items-center gap-1 sm:gap-2">
               <Phone className="w-3 h-3 sm:w-4 sm:h-4" />
-              <span className="hidden md:inline">+977 980-3016479</span>
+              <span className="hidden md:inline">+977 9849011240</span>
               <span className="md:hidden">Call</span>
             </div>
           </div>

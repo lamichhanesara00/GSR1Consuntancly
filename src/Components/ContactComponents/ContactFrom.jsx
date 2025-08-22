@@ -215,7 +215,7 @@ export default function ContactFrom() {
                       <Phone className="h-5 w-5 text-gray-500 flex-shrink-0" />
                       <div>
                         <div className="font-medium text-gray-800">
-                          +977 980-3016479
+                          +977 9849011240
                         </div>
                         <div className="text-gray-600 text-sm">Mobile</div>
                       </div>
